@@ -9,7 +9,7 @@
 <body>
 <main>
 <h1>Privacy policy</h1>
-<p class="muted">FCC Ham Radio Exam Prep · Effective December 25, 2026</p>
+<p class="muted">FCC Ham Radio Exam Prep · Effective December 26, 2026</p>
 
 <p>FCC Ham Radio Exam Prep ("the app") helps you study for the US amateur radio Technician (Element&nbsp;2, 2026–2030 question pool), General (Element&nbsp;3) and Amateur Extra (Element&nbsp;4) exams. Version&nbsp;1.0 covers all three. It is made by Harnish Patel ("I"). Bundle id / package name: <code>com.harnishpatel.hamprep</code>. It is an independent app. It is not a government app, and it is not made by or affiliated with the FCC or the ARRL.</p>
 
@@ -25,6 +25,7 @@
 <li><strong>Usage statistics.</strong> If analytics is switched on in the version you use, the app sends anonymous events to PostHog, such as "finished a practice exam" with its score, or "opened the paywall". These events carry a random ID and app and device details such as the app version, phone model, operating system and language. They don't include your name, email, typed text or location. I use them to see which parts of the app help people pass.</li>
 <li><strong>Crash reports.</strong> If crash reporting is switched on, the app sends crash details to Sentry: what went wrong in the code, the app version and device details. Crash reports don't include screenshots or your name.</li>
 <li><strong>Optional sign-in and cloud sync.</strong> Signing in is optional. You can study without an account. If you choose to sign in with an Email link, Google or Apple (Sign in with Apple on iPhone), your email address (or Apple's private relay address) and a random account ID are stored in my database (<a href="https://supabase.com">Supabase</a>), and your study progress and settings sync across devices: answers, flashcard progress, practice exam results, finished lessons, exam dates, reminder time and related settings. You can delete your account and all synced cloud data anytime under Settings → Account → Delete account, or via <a href="delete-account.html">Delete your account</a>.</li>
+<li><strong>AI Learning Coach (optional).</strong> When you choose to use the in-app AI Learning Coach, the FCC practice question context, weak-topic summary, and follow-up questions you type are sent securely through our Supabase backend to <strong>Google Gemini</strong> to generate study explanations. We do not sell this data, do not send your password or payment details to Google Gemini, and only store a daily usage counter (<code>ai_coach_usage</code>) linked to your account to enforce fair-use limits.</li>
 </ul>
 <p>Like any internet service, these providers receive your IP address when the app connects to them. I ask PostHog not to look up your location from it.</p>
 
