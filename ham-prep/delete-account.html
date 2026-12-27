@@ -9,7 +9,7 @@
 <body>
 <main>
 <h1>Delete your FCC Ham Radio Exam Prep account</h1>
-<p>FCC Ham Radio Exam Prep (developer Harnish Patel, bundle id <code>com.harnishpatel.hamprep</code>) is offline-first. You can study without an account. An account exists only if you chose optional sign-in with an Email link, Google or Apple to sync progress across devices via <a href="https://supabase.com">Supabase</a>.</p>
+<p>FCC Ham Radio Exam Prep (developer Harnish Patel, bundle id <code>com.harnishpatel.hamprep</code>) is offline-first. You can study without an account. An account exists only if you chose optional sign-in with an Email link, Google or Apple to sync progress and purchased passes across devices via <a href="https://supabase.com">Supabase</a>.</p>
 
 <h2>In the app (immediate)</h2>
 <ol>
@@ -17,7 +17,7 @@
 <li>Go to Settings → Account → Delete account.</li>
 <li>Tap Delete to confirm.</li>
 </ol>
-<p>Deletion of your account and synced cloud data starts immediately when you confirm in the app.</p>
+<p>Deletion of your account and synced cloud data starts immediately when you confirm in the app. On that phone, your local study progress and cached passes for the account are also cleared.</p>
 
 <h2>By email</h2>
 <p>If you no longer have the app, email <a href="mailto:patelharnish8080@gmail.com?subject=Delete%20my%20account">patelharnish8080@gmail.com</a> from the address you signed in with, or tell me that address, and say you want your account deleted. I delete it within 7 days and reply to confirm.</p>
@@ -26,13 +26,16 @@
 <ul>
 <li>Your account and profile: your email address and account ID.</li>
 <li>All synced cloud data: answers, flashcard progress, practice exams, completed lessons, exam dates, reminder time and trial start.</li>
+<li>On the phone where you delete the account in the app: that account's local study progress and cached passes.</li>
 </ul>
 <p>Deletion is immediate in the app (or within 7 days by email). Backups roll off within 30 days.</p>
 
 <h2>What is not deleted</h2>
 <ul>
-<li>Progress stored on your phone stays there until you delete the app.</li>
-<li>Store purchase records stay with Apple or Google under their own policies. Passes you bought stay with the App Store or Google Play account that paid for them, and you can restore them in the app.</li>
+<li>The free trial timing on your phone stays as it was and is not restarted. Appearance and other device preferences stay.</li>
+<li>A purchased pass belongs to the Ham Prep account it was attached to. After that account is deleted, the pass stays locked and cannot be restored onto another account. Email <a href="mailto:patelharnish8080@gmail.com">patelharnish8080@gmail.com</a> if you need the pass moved to a new account.</li>
+<li>To keep the pass locked, a record of the store purchase is kept in the Supabase database: the store transaction ID, the pass product, the store, purchase time, and the random RevenueCat app user ID. It does not include your email address.</li>
+<li>Store purchase records also stay with Apple or Google under their own policies.</li>
 <li>Question problem reports are kept without any user ID link to you, so the content can be fixed.</li>
 </ul>
 
